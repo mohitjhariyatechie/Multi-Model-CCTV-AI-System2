@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CCTV AI Multi Model System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    🔥 Multi-Model CCTV AI Surveillance System
+</header>
+
+<div class="video-container">
+    <img src="{{ url_for('video') }}">
+</div>
+
+<div class="button-group">
+    <form action="/start" method="post" style="display:inline;">
+        <button class="start-btn">Start Detection</button>
+    </form>
+
+    <form action="/stop" method="post" style="display:inline;">
+        <button class="stop-btn">Stop Detection</button>
+    </form>
+</div>
+
+<div class="results">
+    <h2>Detected Objects</h2>
+
+    {% for item in detections %}
+        <div class="detection-card">
+            {{ item }}
+        </div>
+    {% endfor %}
+
+</div>
+
+<footer>
+    Powered by YOLOv8 + Flask + OpenCV
+</footer>
+
+</body>
+</html>
+
+

@@ -1,0 +1,5 @@
+LOITERING_THRESHOLD = 10
+ALERT_FOLDER = "alerts"
+PERSON_MODEL_PATH = "yolov8n.pt"
+FIRE_MODEL_PATH = "yolov8n.pt"
+WEAPON_MODEL_PATH = "yolov8n.pt"
